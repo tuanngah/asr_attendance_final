@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+scipy
+scikit-learn
+librosa
+sounddevice
+soundfile
+transformers
+accelerate
+sentencepiece
+speechbrain
+huggingface_hub
+torchaudio

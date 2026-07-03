@@ -1,0 +1,133 @@
+{
+  "model": "speechbrain/spkrec-ecapa-voxceleb",
+  "device": "cuda",
+  "students": {
+    "student_001": {
+      "source": "live_enrollment",
+      "num_files": 8,
+      "files": [
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\live_enrollment\\student_001\\student_001_live_enroll_01_20260703_230540.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\live_enrollment\\student_001\\student_001_live_enroll_02_20260703_230548.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\live_enrollment\\student_001\\student_001_live_enroll_03_20260703_230554.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\live_enrollment\\student_001\\student_001_live_enroll_04_20260703_230602.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\live_enrollment\\student_001\\student_001_live_enroll_05_20260703_230609.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\live_enrollment\\student_001\\student_001_live_enroll_06_20260703_230617.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\live_enrollment\\student_001\\student_001_live_enroll_07_20260703_230624.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\live_enrollment\\student_001\\student_001_live_enroll_08_20260703_230630.wav"
+      ]
+    },
+    "student_002": {
+      "source": "dataset_enrollment",
+      "num_files": 15,
+      "files": [
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_002\\rec_0011_student_002_attendance_extra_att_01_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_002\\rec_0012_student_002_attendance_extra_att_01_take2.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_002\\rec_0013_student_002_attendance_extra_att_02_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_002\\rec_0014_student_002_attendance_extra_att_02_take2.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_002\\rec_0015_student_002_attendance_extra_att_03_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_002\\rec_0016_student_002_attendance_extra_att_03_take2.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_002\\rec_0130_student_002_midterm_non_emergency_clean_31_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_002\\rec_0131_student_002_midterm_non_emergency_clean_34_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_002\\rec_0132_student_002_midterm_non_emergency_clean_36_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_002\\rec_0133_student_002_midterm_non_emergency_clean_37_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_002\\rec_0134_student_002_midterm_non_emergency_crowd_noise_39_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_002\\rec_0135_student_002_midterm_non_emergency_indoor_noise_32_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_002\\rec_0136_student_002_midterm_non_emergency_indoor_noise_35_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_002\\rec_0137_student_002_midterm_non_emergency_indoor_noise_38_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_002\\rec_0138_student_002_midterm_non_emergency_outdoor_noise_33_take1.wav"
+      ]
+    },
+    "student_003": {
+      "source": "dataset_enrollment",
+      "num_files": 14,
+      "files": [
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_003\\rec_0021_student_003_attendance_extra_att_01_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_003\\rec_0022_student_003_attendance_extra_att_01_take2.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_003\\rec_0023_student_003_attendance_extra_att_02_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_003\\rec_0024_student_003_attendance_extra_att_02_take2.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_003\\rec_0025_student_003_attendance_extra_att_03_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_003\\rec_0026_student_003_attendance_extra_att_03_take2.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_003\\rec_0169_student_003_midterm_non_emergency_clean_02_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_003\\rec_0170_student_003_midterm_non_emergency_clean_03_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_003\\rec_0171_student_003_midterm_non_emergency_clean_04_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_003\\rec_0172_student_003_midterm_non_emergency_crowd_noise_09_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_003\\rec_0173_student_003_midterm_non_emergency_indoor_noise_05_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_003\\rec_0174_student_003_midterm_non_emergency_indoor_noise_06_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_003\\rec_0175_student_003_midterm_non_emergency_indoor_noise_07_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_003\\rec_0176_student_003_midterm_non_emergency_outdoor_noise_08_take1.wav"
+      ]
+    },
+    "student_004": {
+      "source": "dataset_enrollment",
+      "num_files": 24,
+      "files": [
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0031_student_004_attendance_extra_att_01_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0032_student_004_attendance_extra_att_01_take2.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0033_student_004_attendance_extra_att_02_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0034_student_004_attendance_extra_att_02_take2.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0035_student_004_attendance_extra_att_03_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0036_student_004_attendance_extra_att_03_take2.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0226_student_004_midterm_non_emergency_clean_01_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0227_student_004_midterm_non_emergency_clean_02_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0228_student_004_midterm_non_emergency_clean_04_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0229_student_004_midterm_non_emergency_clean_07_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0230_student_004_midterm_non_emergency_clean_10_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0231_student_004_midterm_non_emergency_crowd_noise_09_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0232_student_004_midterm_non_emergency_indoor_noise_01_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0233_student_004_midterm_non_emergency_indoor_noise_03_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0234_student_004_midterm_non_emergency_indoor_noise_05_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0235_student_004_midterm_non_emergency_indoor_noise_08_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0236_student_004_midterm_non_emergency_indoor_noise_12_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0237_student_004_midterm_non_emergency_indoor_noise_13_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0238_student_004_midterm_non_emergency_indoor_noise_14_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0239_student_004_midterm_non_emergency_indoor_noise_15_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0240_student_004_midterm_non_emergency_indoor_noise_16_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0241_student_004_midterm_non_emergency_indoor_noise_17_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0242_student_004_midterm_non_emergency_outdoor_noise_06_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_004\\rec_0243_student_004_midterm_non_emergency_outdoor_noise_11_take1.wav"
+      ]
+    },
+    "student_005": {
+      "source": "dataset_enrollment",
+      "num_files": 15,
+      "files": [
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_005\\rec_0041_student_005_attendance_extra_att_01_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_005\\rec_0042_student_005_attendance_extra_att_01_take2.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_005\\rec_0043_student_005_attendance_extra_att_02_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_005\\rec_0044_student_005_attendance_extra_att_02_take2.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_005\\rec_0045_student_005_attendance_extra_att_03_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_005\\rec_0046_student_005_attendance_extra_att_03_take2.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_005\\rec_0274_student_005_midterm_non_emergency_clean_01_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_005\\rec_0275_student_005_midterm_non_emergency_clean_03_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_005\\rec_0276_student_005_midterm_non_emergency_clean_06_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_005\\rec_0277_student_005_midterm_non_emergency_clean_09_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_005\\rec_0278_student_005_midterm_non_emergency_indoor_noise_02_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_005\\rec_0279_student_005_midterm_non_emergency_indoor_noise_05_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_005\\rec_0280_student_005_midterm_non_emergency_indoor_noise_07_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_005\\rec_0281_student_005_midterm_non_emergency_outdoor_noise_04_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_005\\rec_0282_student_005_midterm_non_emergency_outdoor_noise_08_take1.wav"
+      ]
+    },
+    "student_006": {
+      "source": "dataset_enrollment",
+      "num_files": 14,
+      "files": [
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_006\\rec_0051_student_006_attendance_extra_att_01_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_006\\rec_0052_student_006_attendance_extra_att_01_take2.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_006\\rec_0053_student_006_attendance_extra_att_02_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_006\\rec_0054_student_006_attendance_extra_att_02_take2.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_006\\rec_0055_student_006_attendance_extra_att_03_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_006\\rec_0056_student_006_attendance_extra_att_03_take2.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_006\\rec_0313_student_006_midterm_non_emergency_clean_neutral_031_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_006\\rec_0314_student_006_midterm_non_emergency_clean_neutral_033_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_006\\rec_0315_student_006_midterm_non_emergency_clean_neutral_035_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_006\\rec_0316_student_006_midterm_non_emergency_clean_neutral_037_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_006\\rec_0317_student_006_midterm_non_emergency_indoor_noise_neutral_032_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_006\\rec_0318_student_006_midterm_non_emergency_indoor_noise_neutral_034_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_006\\rec_0319_student_006_midterm_non_emergency_indoor_noise_neutral_036_take1.wav",
+        "F:\\K16AIRB\\NamHoc\\2025-2026\\Ki_3\\ASR\\Final\\asr_attendance\\data\\processed\\wav_16k\\student_006\\rec_0320_student_006_midterm_non_emergency_indoor_noise_neutral_038_take1.wav"
+      ]
+    }
+  },
+  "profile_rule": "prefer live_enrollment if available; otherwise use dataset enrollment_manifest"
+}

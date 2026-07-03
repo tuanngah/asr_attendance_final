@@ -1,0 +1,145 @@
+﻿trial_id,test_recording_id,test_student_id,claimed_student_id,processed_path,label,trial_type,text
+trial_0001,rec_0007,student_001,student_001,data/processed/wav_16k/student_001/rec_0007_student_001_attendance_extra_att_04_take1.wav,1,genuine,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0002,rec_0007,student_001,student_002,data/processed/wav_16k/student_001/rec_0007_student_001_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0003,rec_0007,student_001,student_003,data/processed/wav_16k/student_001/rec_0007_student_001_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0004,rec_0007,student_001,student_004,data/processed/wav_16k/student_001/rec_0007_student_001_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0005,rec_0007,student_001,student_005,data/processed/wav_16k/student_001/rec_0007_student_001_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0006,rec_0007,student_001,student_006,data/processed/wav_16k/student_001/rec_0007_student_001_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0007,rec_0008,student_001,student_001,data/processed/wav_16k/student_001/rec_0008_student_001_attendance_extra_att_04_take2.wav,1,genuine,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0008,rec_0008,student_001,student_002,data/processed/wav_16k/student_001/rec_0008_student_001_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0009,rec_0008,student_001,student_003,data/processed/wav_16k/student_001/rec_0008_student_001_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0010,rec_0008,student_001,student_004,data/processed/wav_16k/student_001/rec_0008_student_001_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0011,rec_0008,student_001,student_005,data/processed/wav_16k/student_001/rec_0008_student_001_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0012,rec_0008,student_001,student_006,data/processed/wav_16k/student_001/rec_0008_student_001_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0013,rec_0009,student_001,student_001,data/processed/wav_16k/student_001/rec_0009_student_001_attendance_extra_att_05_take1.wav,1,genuine,Nguyen Anh Tuan xác nhận có mặt.
+trial_0014,rec_0009,student_001,student_002,data/processed/wav_16k/student_001/rec_0009_student_001_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Anh Tuan xác nhận có mặt.
+trial_0015,rec_0009,student_001,student_003,data/processed/wav_16k/student_001/rec_0009_student_001_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Anh Tuan xác nhận có mặt.
+trial_0016,rec_0009,student_001,student_004,data/processed/wav_16k/student_001/rec_0009_student_001_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Anh Tuan xác nhận có mặt.
+trial_0017,rec_0009,student_001,student_005,data/processed/wav_16k/student_001/rec_0009_student_001_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Anh Tuan xác nhận có mặt.
+trial_0018,rec_0009,student_001,student_006,data/processed/wav_16k/student_001/rec_0009_student_001_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Anh Tuan xác nhận có mặt.
+trial_0019,rec_0010,student_001,student_001,data/processed/wav_16k/student_001/rec_0010_student_001_attendance_extra_att_05_take2.wav,1,genuine,Nguyen Anh Tuan xác nhận có mặt.
+trial_0020,rec_0010,student_001,student_002,data/processed/wav_16k/student_001/rec_0010_student_001_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Anh Tuan xác nhận có mặt.
+trial_0021,rec_0010,student_001,student_003,data/processed/wav_16k/student_001/rec_0010_student_001_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Anh Tuan xác nhận có mặt.
+trial_0022,rec_0010,student_001,student_004,data/processed/wav_16k/student_001/rec_0010_student_001_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Anh Tuan xác nhận có mặt.
+trial_0023,rec_0010,student_001,student_005,data/processed/wav_16k/student_001/rec_0010_student_001_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Anh Tuan xác nhận có mặt.
+trial_0024,rec_0010,student_001,student_006,data/processed/wav_16k/student_001/rec_0010_student_001_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Anh Tuan xác nhận có mặt.
+trial_0025,rec_0017,student_002,student_002,data/processed/wav_16k/student_002/rec_0017_student_002_attendance_extra_att_04_take1.wav,1,genuine,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0026,rec_0017,student_002,student_001,data/processed/wav_16k/student_002/rec_0017_student_002_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0027,rec_0017,student_002,student_003,data/processed/wav_16k/student_002/rec_0017_student_002_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0028,rec_0017,student_002,student_004,data/processed/wav_16k/student_002/rec_0017_student_002_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0029,rec_0017,student_002,student_005,data/processed/wav_16k/student_002/rec_0017_student_002_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0030,rec_0017,student_002,student_006,data/processed/wav_16k/student_002/rec_0017_student_002_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0031,rec_0018,student_002,student_002,data/processed/wav_16k/student_002/rec_0018_student_002_attendance_extra_att_04_take2.wav,1,genuine,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0032,rec_0018,student_002,student_001,data/processed/wav_16k/student_002/rec_0018_student_002_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0033,rec_0018,student_002,student_003,data/processed/wav_16k/student_002/rec_0018_student_002_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0034,rec_0018,student_002,student_004,data/processed/wav_16k/student_002/rec_0018_student_002_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0035,rec_0018,student_002,student_005,data/processed/wav_16k/student_002/rec_0018_student_002_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0036,rec_0018,student_002,student_006,data/processed/wav_16k/student_002/rec_0018_student_002_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0037,rec_0019,student_002,student_002,data/processed/wav_16k/student_002/rec_0019_student_002_attendance_extra_att_05_take1.wav,1,genuine,Vu Duy Minh Tien xác nhận có mặt.
+trial_0038,rec_0019,student_002,student_001,data/processed/wav_16k/student_002/rec_0019_student_002_attendance_extra_att_05_take1.wav,0,impostor,Vu Duy Minh Tien xác nhận có mặt.
+trial_0039,rec_0019,student_002,student_003,data/processed/wav_16k/student_002/rec_0019_student_002_attendance_extra_att_05_take1.wav,0,impostor,Vu Duy Minh Tien xác nhận có mặt.
+trial_0040,rec_0019,student_002,student_004,data/processed/wav_16k/student_002/rec_0019_student_002_attendance_extra_att_05_take1.wav,0,impostor,Vu Duy Minh Tien xác nhận có mặt.
+trial_0041,rec_0019,student_002,student_005,data/processed/wav_16k/student_002/rec_0019_student_002_attendance_extra_att_05_take1.wav,0,impostor,Vu Duy Minh Tien xác nhận có mặt.
+trial_0042,rec_0019,student_002,student_006,data/processed/wav_16k/student_002/rec_0019_student_002_attendance_extra_att_05_take1.wav,0,impostor,Vu Duy Minh Tien xác nhận có mặt.
+trial_0043,rec_0020,student_002,student_002,data/processed/wav_16k/student_002/rec_0020_student_002_attendance_extra_att_05_take2.wav,1,genuine,Vu Duy Minh Tien xác nhận có mặt.
+trial_0044,rec_0020,student_002,student_001,data/processed/wav_16k/student_002/rec_0020_student_002_attendance_extra_att_05_take2.wav,0,impostor,Vu Duy Minh Tien xác nhận có mặt.
+trial_0045,rec_0020,student_002,student_003,data/processed/wav_16k/student_002/rec_0020_student_002_attendance_extra_att_05_take2.wav,0,impostor,Vu Duy Minh Tien xác nhận có mặt.
+trial_0046,rec_0020,student_002,student_004,data/processed/wav_16k/student_002/rec_0020_student_002_attendance_extra_att_05_take2.wav,0,impostor,Vu Duy Minh Tien xác nhận có mặt.
+trial_0047,rec_0020,student_002,student_005,data/processed/wav_16k/student_002/rec_0020_student_002_attendance_extra_att_05_take2.wav,0,impostor,Vu Duy Minh Tien xác nhận có mặt.
+trial_0048,rec_0020,student_002,student_006,data/processed/wav_16k/student_002/rec_0020_student_002_attendance_extra_att_05_take2.wav,0,impostor,Vu Duy Minh Tien xác nhận có mặt.
+trial_0049,rec_0027,student_003,student_003,data/processed/wav_16k/student_003/rec_0027_student_003_attendance_extra_att_04_take1.wav,1,genuine,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0050,rec_0027,student_003,student_001,data/processed/wav_16k/student_003/rec_0027_student_003_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0051,rec_0027,student_003,student_002,data/processed/wav_16k/student_003/rec_0027_student_003_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0052,rec_0027,student_003,student_004,data/processed/wav_16k/student_003/rec_0027_student_003_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0053,rec_0027,student_003,student_005,data/processed/wav_16k/student_003/rec_0027_student_003_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0054,rec_0027,student_003,student_006,data/processed/wav_16k/student_003/rec_0027_student_003_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0055,rec_0028,student_003,student_003,data/processed/wav_16k/student_003/rec_0028_student_003_attendance_extra_att_04_take2.wav,1,genuine,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0056,rec_0028,student_003,student_001,data/processed/wav_16k/student_003/rec_0028_student_003_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0057,rec_0028,student_003,student_002,data/processed/wav_16k/student_003/rec_0028_student_003_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0058,rec_0028,student_003,student_004,data/processed/wav_16k/student_003/rec_0028_student_003_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0059,rec_0028,student_003,student_005,data/processed/wav_16k/student_003/rec_0028_student_003_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0060,rec_0028,student_003,student_006,data/processed/wav_16k/student_003/rec_0028_student_003_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0061,rec_0029,student_003,student_003,data/processed/wav_16k/student_003/rec_0029_student_003_attendance_extra_att_05_take1.wav,1,genuine,Nguyen Tien Minh xác nhận có mặt.
+trial_0062,rec_0029,student_003,student_001,data/processed/wav_16k/student_003/rec_0029_student_003_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Tien Minh xác nhận có mặt.
+trial_0063,rec_0029,student_003,student_002,data/processed/wav_16k/student_003/rec_0029_student_003_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Tien Minh xác nhận có mặt.
+trial_0064,rec_0029,student_003,student_004,data/processed/wav_16k/student_003/rec_0029_student_003_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Tien Minh xác nhận có mặt.
+trial_0065,rec_0029,student_003,student_005,data/processed/wav_16k/student_003/rec_0029_student_003_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Tien Minh xác nhận có mặt.
+trial_0066,rec_0029,student_003,student_006,data/processed/wav_16k/student_003/rec_0029_student_003_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Tien Minh xác nhận có mặt.
+trial_0067,rec_0030,student_003,student_003,data/processed/wav_16k/student_003/rec_0030_student_003_attendance_extra_att_05_take2.wav,1,genuine,Nguyen Tien Minh xác nhận có mặt.
+trial_0068,rec_0030,student_003,student_001,data/processed/wav_16k/student_003/rec_0030_student_003_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Tien Minh xác nhận có mặt.
+trial_0069,rec_0030,student_003,student_002,data/processed/wav_16k/student_003/rec_0030_student_003_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Tien Minh xác nhận có mặt.
+trial_0070,rec_0030,student_003,student_004,data/processed/wav_16k/student_003/rec_0030_student_003_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Tien Minh xác nhận có mặt.
+trial_0071,rec_0030,student_003,student_005,data/processed/wav_16k/student_003/rec_0030_student_003_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Tien Minh xác nhận có mặt.
+trial_0072,rec_0030,student_003,student_006,data/processed/wav_16k/student_003/rec_0030_student_003_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Tien Minh xác nhận có mặt.
+trial_0073,rec_0037,student_004,student_004,data/processed/wav_16k/student_004/rec_0037_student_004_attendance_extra_att_04_take1.wav,1,genuine,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0074,rec_0037,student_004,student_001,data/processed/wav_16k/student_004/rec_0037_student_004_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0075,rec_0037,student_004,student_002,data/processed/wav_16k/student_004/rec_0037_student_004_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0076,rec_0037,student_004,student_003,data/processed/wav_16k/student_004/rec_0037_student_004_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0077,rec_0037,student_004,student_005,data/processed/wav_16k/student_004/rec_0037_student_004_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0078,rec_0037,student_004,student_006,data/processed/wav_16k/student_004/rec_0037_student_004_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0079,rec_0038,student_004,student_004,data/processed/wav_16k/student_004/rec_0038_student_004_attendance_extra_att_04_take2.wav,1,genuine,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0080,rec_0038,student_004,student_001,data/processed/wav_16k/student_004/rec_0038_student_004_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0081,rec_0038,student_004,student_002,data/processed/wav_16k/student_004/rec_0038_student_004_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0082,rec_0038,student_004,student_003,data/processed/wav_16k/student_004/rec_0038_student_004_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0083,rec_0038,student_004,student_005,data/processed/wav_16k/student_004/rec_0038_student_004_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0084,rec_0038,student_004,student_006,data/processed/wav_16k/student_004/rec_0038_student_004_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0085,rec_0039,student_004,student_004,data/processed/wav_16k/student_004/rec_0039_student_004_attendance_extra_att_05_take1.wav,1,genuine,Pham Tuan Anh xác nhận có mặt.
+trial_0086,rec_0039,student_004,student_001,data/processed/wav_16k/student_004/rec_0039_student_004_attendance_extra_att_05_take1.wav,0,impostor,Pham Tuan Anh xác nhận có mặt.
+trial_0087,rec_0039,student_004,student_002,data/processed/wav_16k/student_004/rec_0039_student_004_attendance_extra_att_05_take1.wav,0,impostor,Pham Tuan Anh xác nhận có mặt.
+trial_0088,rec_0039,student_004,student_003,data/processed/wav_16k/student_004/rec_0039_student_004_attendance_extra_att_05_take1.wav,0,impostor,Pham Tuan Anh xác nhận có mặt.
+trial_0089,rec_0039,student_004,student_005,data/processed/wav_16k/student_004/rec_0039_student_004_attendance_extra_att_05_take1.wav,0,impostor,Pham Tuan Anh xác nhận có mặt.
+trial_0090,rec_0039,student_004,student_006,data/processed/wav_16k/student_004/rec_0039_student_004_attendance_extra_att_05_take1.wav,0,impostor,Pham Tuan Anh xác nhận có mặt.
+trial_0091,rec_0040,student_004,student_004,data/processed/wav_16k/student_004/rec_0040_student_004_attendance_extra_att_05_take2.wav,1,genuine,Pham Tuan Anh xác nhận có mặt.
+trial_0092,rec_0040,student_004,student_001,data/processed/wav_16k/student_004/rec_0040_student_004_attendance_extra_att_05_take2.wav,0,impostor,Pham Tuan Anh xác nhận có mặt.
+trial_0093,rec_0040,student_004,student_002,data/processed/wav_16k/student_004/rec_0040_student_004_attendance_extra_att_05_take2.wav,0,impostor,Pham Tuan Anh xác nhận có mặt.
+trial_0094,rec_0040,student_004,student_003,data/processed/wav_16k/student_004/rec_0040_student_004_attendance_extra_att_05_take2.wav,0,impostor,Pham Tuan Anh xác nhận có mặt.
+trial_0095,rec_0040,student_004,student_005,data/processed/wav_16k/student_004/rec_0040_student_004_attendance_extra_att_05_take2.wav,0,impostor,Pham Tuan Anh xác nhận có mặt.
+trial_0096,rec_0040,student_004,student_006,data/processed/wav_16k/student_004/rec_0040_student_004_attendance_extra_att_05_take2.wav,0,impostor,Pham Tuan Anh xác nhận có mặt.
+trial_0097,rec_0047,student_005,student_005,data/processed/wav_16k/student_005/rec_0047_student_005_attendance_extra_att_04_take1.wav,1,genuine,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0098,rec_0047,student_005,student_001,data/processed/wav_16k/student_005/rec_0047_student_005_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0099,rec_0047,student_005,student_002,data/processed/wav_16k/student_005/rec_0047_student_005_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0100,rec_0047,student_005,student_003,data/processed/wav_16k/student_005/rec_0047_student_005_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0101,rec_0047,student_005,student_004,data/processed/wav_16k/student_005/rec_0047_student_005_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0102,rec_0047,student_005,student_006,data/processed/wav_16k/student_005/rec_0047_student_005_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0103,rec_0048,student_005,student_005,data/processed/wav_16k/student_005/rec_0048_student_005_attendance_extra_att_04_take2.wav,1,genuine,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0104,rec_0048,student_005,student_001,data/processed/wav_16k/student_005/rec_0048_student_005_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0105,rec_0048,student_005,student_002,data/processed/wav_16k/student_005/rec_0048_student_005_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0106,rec_0048,student_005,student_003,data/processed/wav_16k/student_005/rec_0048_student_005_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0107,rec_0048,student_005,student_004,data/processed/wav_16k/student_005/rec_0048_student_005_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0108,rec_0048,student_005,student_006,data/processed/wav_16k/student_005/rec_0048_student_005_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0109,rec_0049,student_005,student_005,data/processed/wav_16k/student_005/rec_0049_student_005_attendance_extra_att_05_take1.wav,1,genuine,Nguyen Thi Lam Nhi xác nhận có mặt.
+trial_0110,rec_0049,student_005,student_001,data/processed/wav_16k/student_005/rec_0049_student_005_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Thi Lam Nhi xác nhận có mặt.
+trial_0111,rec_0049,student_005,student_002,data/processed/wav_16k/student_005/rec_0049_student_005_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Thi Lam Nhi xác nhận có mặt.
+trial_0112,rec_0049,student_005,student_003,data/processed/wav_16k/student_005/rec_0049_student_005_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Thi Lam Nhi xác nhận có mặt.
+trial_0113,rec_0049,student_005,student_004,data/processed/wav_16k/student_005/rec_0049_student_005_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Thi Lam Nhi xác nhận có mặt.
+trial_0114,rec_0049,student_005,student_006,data/processed/wav_16k/student_005/rec_0049_student_005_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Thi Lam Nhi xác nhận có mặt.
+trial_0115,rec_0050,student_005,student_005,data/processed/wav_16k/student_005/rec_0050_student_005_attendance_extra_att_05_take2.wav,1,genuine,Nguyen Thi Lam Nhi xác nhận có mặt.
+trial_0116,rec_0050,student_005,student_001,data/processed/wav_16k/student_005/rec_0050_student_005_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Thi Lam Nhi xác nhận có mặt.
+trial_0117,rec_0050,student_005,student_002,data/processed/wav_16k/student_005/rec_0050_student_005_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Thi Lam Nhi xác nhận có mặt.
+trial_0118,rec_0050,student_005,student_003,data/processed/wav_16k/student_005/rec_0050_student_005_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Thi Lam Nhi xác nhận có mặt.
+trial_0119,rec_0050,student_005,student_004,data/processed/wav_16k/student_005/rec_0050_student_005_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Thi Lam Nhi xác nhận có mặt.
+trial_0120,rec_0050,student_005,student_006,data/processed/wav_16k/student_005/rec_0050_student_005_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Thi Lam Nhi xác nhận có mặt.
+trial_0121,rec_0057,student_006,student_006,data/processed/wav_16k/student_006/rec_0057_student_006_attendance_extra_att_04_take1.wav,1,genuine,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0122,rec_0057,student_006,student_001,data/processed/wav_16k/student_006/rec_0057_student_006_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0123,rec_0057,student_006,student_002,data/processed/wav_16k/student_006/rec_0057_student_006_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0124,rec_0057,student_006,student_003,data/processed/wav_16k/student_006/rec_0057_student_006_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0125,rec_0057,student_006,student_004,data/processed/wav_16k/student_006/rec_0057_student_006_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0126,rec_0057,student_006,student_005,data/processed/wav_16k/student_006/rec_0057_student_006_attendance_extra_att_04_take1.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0127,rec_0058,student_006,student_006,data/processed/wav_16k/student_006/rec_0058_student_006_attendance_extra_att_04_take2.wav,1,genuine,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0128,rec_0058,student_006,student_001,data/processed/wav_16k/student_006/rec_0058_student_006_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0129,rec_0058,student_006,student_002,data/processed/wav_16k/student_006/rec_0058_student_006_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0130,rec_0058,student_006,student_003,data/processed/wav_16k/student_006/rec_0058_student_006_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0131,rec_0058,student_006,student_004,data/processed/wav_16k/student_006/rec_0058_student_006_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0132,rec_0058,student_006,student_005,data/processed/wav_16k/student_006/rec_0058_student_006_attendance_extra_att_04_take2.wav,0,impostor,Em xác nhận có mặt trong buổi học hôm nay.
+trial_0133,rec_0059,student_006,student_006,data/processed/wav_16k/student_006/rec_0059_student_006_attendance_extra_att_05_take1.wav,1,genuine,Nguyen Vu Phung Anh xác nhận có mặt.
+trial_0134,rec_0059,student_006,student_001,data/processed/wav_16k/student_006/rec_0059_student_006_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Vu Phung Anh xác nhận có mặt.
+trial_0135,rec_0059,student_006,student_002,data/processed/wav_16k/student_006/rec_0059_student_006_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Vu Phung Anh xác nhận có mặt.
+trial_0136,rec_0059,student_006,student_003,data/processed/wav_16k/student_006/rec_0059_student_006_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Vu Phung Anh xác nhận có mặt.
+trial_0137,rec_0059,student_006,student_004,data/processed/wav_16k/student_006/rec_0059_student_006_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Vu Phung Anh xác nhận có mặt.
+trial_0138,rec_0059,student_006,student_005,data/processed/wav_16k/student_006/rec_0059_student_006_attendance_extra_att_05_take1.wav,0,impostor,Nguyen Vu Phung Anh xác nhận có mặt.
+trial_0139,rec_0060,student_006,student_006,data/processed/wav_16k/student_006/rec_0060_student_006_attendance_extra_att_05_take2.wav,1,genuine,Nguyen Vu Phung Anh xác nhận có mặt.
+trial_0140,rec_0060,student_006,student_001,data/processed/wav_16k/student_006/rec_0060_student_006_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Vu Phung Anh xác nhận có mặt.
+trial_0141,rec_0060,student_006,student_002,data/processed/wav_16k/student_006/rec_0060_student_006_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Vu Phung Anh xác nhận có mặt.
+trial_0142,rec_0060,student_006,student_003,data/processed/wav_16k/student_006/rec_0060_student_006_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Vu Phung Anh xác nhận có mặt.
+trial_0143,rec_0060,student_006,student_004,data/processed/wav_16k/student_006/rec_0060_student_006_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Vu Phung Anh xác nhận có mặt.
+trial_0144,rec_0060,student_006,student_005,data/processed/wav_16k/student_006/rec_0060_student_006_attendance_extra_att_05_take2.wav,0,impostor,Nguyen Vu Phung Anh xác nhận có mặt.
